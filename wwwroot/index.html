@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title></title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<canvas id="scene"></canvas>
+<header><div><small data-t="brand"></small><h1 data-t="title"></h1></div><output id="status" role="status" data-t="connecting"></output></header>
+<main>
+  <section class="hud"><div><small data-t="alt"></small><b id="alt">0.0</b></div><div><small data-t="speed"></small><b id="speed">0.0</b></div><div><small data-t="climb"></small><b id="climb">0.0</b></div></section>
+  <fieldset id="panel" disabled><button id="arm" data-t="arm"></button><button id="pause" data-t="pause"></button><button id="reset" data-t="reset"></button><label><input id="wind" type="checkbox"><span data-t="wind"></span></label>
+  <label><span data-t="camera"></span> <select id="camera"><option value="chase" data-t="chase"></option><option value="pilot" data-t="pilot"></option><option value="tower" data-t="tower"></option><option value="top" data-t="top"></option></select></label></fieldset>
+</main>
+<footer><section><div class="stick" id="left"><i></i></div><strong data-t="left"></strong><small data-t="leftKeys"></small></section>
+<p data-t="hint"></p><section><div class="stick" id="right"><i></i></div><strong data-t="right"></strong><small data-t="rightKeys"></small></section></footer>
+<script type="module" src="/app.js"></script>
+</body></html>

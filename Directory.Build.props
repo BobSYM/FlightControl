@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <!-- The .NET 10.0.101 Source Link Git reader does not support SHA-256 repositories. -->
+    <EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>
+  </PropertyGroup>
+</Project>
