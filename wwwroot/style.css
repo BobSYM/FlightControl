@@ -1,0 +1,15 @@
+:root{font:15px system-ui,sans-serif;color:#f1faf9;background:#152733;color-scheme:dark;--glass:#112b36e8;--accent:#78edd4}
+*{box-sizing:border-box}body{margin:0}#scene{position:fixed;inset:0;width:100%;height:100%;display:block}
+header,main,footer{position:relative;margin:clamp(8px,2vw,24px);pointer-events:none}
+header{display:flex;align-items:center;justify-content:space-between;background:var(--glass);padding:10px 18px;border-left:3px solid var(--accent);border-radius:8px}
+h1{font-size:clamp(17px,2vw,25px);margin:2px 0}small{display:block;color:#a8c8cf;font-size:12px;letter-spacing:.08em}output{color:var(--accent);text-align:right}
+main{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;flex-wrap:wrap}
+.hud,fieldset{display:flex;gap:14px;background:var(--glass);padding:12px;border:0;border-radius:8px;margin:0}
+.hud b{font:600 23px ui-monospace,monospace}fieldset{pointer-events:auto;align-items:center;flex-wrap:wrap;gap:8px}
+button,select{background:#274451;color:inherit;border:1px solid #54727b;border-radius:5px;padding:7px;cursor:pointer}
+button:disabled{opacity:.55}#arm{color:var(--accent)}label{display:flex;align-items:center;gap:4px}
+footer{position:fixed;bottom:0;left:0;right:0;display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+footer section,footer p{background:var(--glass);padding:10px;border-radius:10px;text-align:center}footer p{font-size:13px;margin:0;max-width:380px}
+.stick{position:relative;width:clamp(76px,12vw,122px);aspect-ratio:1;border:1px solid #86aeaf;border-radius:50%;touch-action:none;pointer-events:auto;user-select:none;background:linear-gradient(90deg,transparent 49.5%,#648088 50%,transparent 50.5%),linear-gradient(transparent 49.5%,#648088 50%,transparent 50.5%),#1c3441}
+.stick i{position:absolute;left:50%;top:50%;width:30%;height:30%;margin:-15%;background:var(--accent);border-radius:50%;box-shadow:0 2px 10px #0007}.stick+strong{display:block;margin:4px 0}
+@media(max-width:620px),(max-height:520px){header,main,footer{margin:6px}header,.hud,fieldset{padding:6px}footer p{font-size:11px}.hud b{font-size:16px}.stick{width:72px}}

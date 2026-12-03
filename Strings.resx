@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="title"><value>四旋翼飞行实验室</value></data>
+  <data name="brand"><value>FC / 飞控台</value></data>
+  <data name="connecting"><value>正在连接模拟器…</value></data>
+  <data name="ready"><value>待命</value></data>
+  <data name="live"><value>电机已启动</value></data>
+  <data name="offline"><value>连接已断开，请刷新重新进入</value></data>
+  <data name="gpu"><value>无法启动 3D 场景，请检查浏览器是否支持 WebGL 2，再刷新页面。</value></data>
+  <data name="arm"><value>启动电机</value></data>
+  <data name="cut"><value>关闭电机</value></data>
+  <data name="pause"><value>暂停</value></data>
+  <data name="resume"><value>继续</value></data>
+  <data name="paused"><value>已暂停</value></data>
+  <data name="reset"><value>返回起飞点</value></data>
+  <data name="wind"><value>阵风</value></data>
+  <data name="camera"><value>观察视角</value></data>
+  <data name="chase"><value>尾随</value></data>
+  <data name="pilot"><value>机载 FPV</value></data>
+  <data name="tower"><value>地面观察</value></data>
+  <data name="top"><value>俯视</value></data>
+  <data name="alt"><value>离地高度 · m</value></data>
+  <data name="speed"><value>地速 · m/s</value></data>
+  <data name="climb"><value>升降率 · m/s</value></data>
+  <data name="left"><value>升降 / 偏航</value></data>
+  <data name="right"><value>俯仰 / 横滚</value></data>
+  <data name="leftKeys"><value>W S · A D</value></data>
+  <data name="rightKeys"><value>↑ ↓ · ← →</value></data>
+  <data name="hint"><value>启动电机后，向上推左杆或按住 W 起飞。松手自动回平，不锁定水平位置。</value></data>
+</root>
